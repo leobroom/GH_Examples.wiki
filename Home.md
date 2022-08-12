@@ -8,6 +8,10 @@ These grasshopper examples i want to share. Hope you like it!
 
 C# Example
 
+### File
+
+[Threads_ContinuousLoop.gh](../../tree/main/Threads/Threads_ContinuousLoop.gh "Continuous Loop within a Thread in Grasshopper")
+
 ### Explanation
 The Grasshopper script shows an example how to deal with threads in the C# Script Editor.
 
@@ -38,6 +42,4 @@ Why you have to invoke the ExpireSolution Method, rather then calling it inside 
 
 Credit to: David Rutten, Eric Anastas
 
-### File
 
-[Threads_ContinuousLoop.gh](../../tree/main/Threads/Threads_ContinuousLoop.gh "Continuous Loop within a Thread in Grasshopper")
